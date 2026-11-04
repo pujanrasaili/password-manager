@@ -1,21 +1,21 @@
-# 🔐 Password Manager
+# Password Manager
 
 A secure web-based Password Manager built with Python Flask, SQLite and encryption.
 
-## ✨ Features
+## Features
 
-- 🔐 Master password protected vault
-- ➕ Add passwords with site, username, category and notes
-- 🔒 Passwords encrypted using Fernet encryption
-- 👁️ Show/hide password toggle
-- 📋 One-click copy to clipboard
-- ⚡ Strong password generator
-- 💪 Password strength meter
-- 🔍 Search by site or username
-- 🗑️ Delete passwords
-- 🎨 Beautiful dark themed UI
+- Master password protected vault
+- Add passwords with site, username, category and notes
+- Passwords encrypted using Fernet encryption
+- Show/hide password toggle
+- One-click copy to clipboard
+- Strong password generator
+- Password strength meter
+- Search by site or username
+- Delete passwords
+- Beautiful dark themed UI
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Backend:** Python, Flask
 - **Database:** SQLite
@@ -23,7 +23,7 @@ A secure web-based Password Manager built with Python Flask, SQLite and encrypti
 - **Frontend:** HTML, CSS, JavaScript
 - **Version Control:** Git & GitHub
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone the repository
    `git clone https://github.com/pujanrasaili/password-manager.git`
