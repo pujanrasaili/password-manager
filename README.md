@@ -45,7 +45,7 @@ A secure web-based Password Manager built with Python Flask, SQLite and encrypti
 
 7. Master password is `admin123`
 
-## 👨‍💻 Author
+## Author
 
 **Pujan Rasaili**
 BSc Honours Software Engineering - University of Bedfordshire
