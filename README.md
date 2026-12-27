@@ -38,12 +38,14 @@ A secure web-based Password Manager built with Python Flask, SQLite and encrypti
 4. Install dependencies
    `pip install flask cryptography`
 
-5. Run the app
+5. Choose your master password. It is read from the environment and is not stored in the code:
+   Windows PowerShell: `$env:VAULT_MASTER_PASSWORD = "your-own-password"`
+   macOS or Linux: `export VAULT_MASTER_PASSWORD="your-own-password"`
+
+6. Run the app
    `python app.py`
 
-6. Open browser and go to `http://127.0.0.1:5000`
-
-7. Master password is `admin123`
+7. Open browser and go to `http://127.0.0.1:5000` and log in with the master password from step 5
 
 ## Author
 

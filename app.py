@@ -1,12 +1,16 @@
 from flask import Flask, render_template, request, redirect, url_for, session, jsonify
 from database import get_connection, init_db, encrypt_password, decrypt_password
+import os
 import secrets
 import string
 
 app = Flask(__name__)
-app.secret_key = 'supersecretkey123'
+app.secret_key = os.environ.get('FLASK_SECRET_KEY') or secrets.token_hex(32)
 
-MASTER_PASSWORD = 'admin123'
+# The master password comes from the environment, never from the code.
+MASTER_PASSWORD = os.environ.get('VAULT_MASTER_PASSWORD')
+if not MASTER_PASSWORD:
+    raise SystemExit('Set the VAULT_MASTER_PASSWORD environment variable before starting the app.')
 
 def generate_password(length=16):
     chars = string.ascii_letters + string.digits + '!@#$%^&*'
@@ -35,7 +39,7 @@ def index():
 def login():
     error = None
     if request.method == 'POST':
-        if request.form['password'] == MASTER_PASSWORD:
+        if secrets.compare_digest(request.form['password'].encode(), MASTER_PASSWORD.encode()):
             session['logged_in'] = True
             return redirect(url_for('index'))
         else:
